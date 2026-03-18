@@ -1,0 +1,7 @@
+user-agent:*
+disallow:
+
+disallow: /herramientas/
+disallow: /textos/
+
+sitemap: http://www.lobo.es/sitemap.xml

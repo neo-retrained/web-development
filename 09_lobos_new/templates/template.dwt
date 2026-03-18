@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>- Nuestros lobos</title>
+<!-- TemplateEndEditable -->
+<link rel="icon" href="../img/favicon.png" type="image/png" size="64x64">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A través de esta página web reivindicamos los derechos del Lobo Ibérico en nuestra comunidad, Castilla-León. Puedes informarte de todas nuestras acciones, visitar nuestra galería de imágenes, o hacerte socio.">
+<meta name="keywords" content="ascel, lobo, lobos, loba, lobas, castilla-león, voluntariado, voluntario, voluntarios, voluntaria, voluntarias, naturaleza, ecosistema, ecosistemas, conservación">
+<meta name="classification" content="animales">
+
+<!--por ahora, me voy a olvidar de como manejar el caché y los cookies en el ordenador del usuario, porque creo que las etiquetas utilizadas en el curso no son las adecuadas. para informarme, usar mdn, w3cschools, y w3c.-->
+
+<meta name="robots" content="index, no follow">
+<link rel="canonical" href="#">
+<!--todavía no entiendo muy bien cómo funciona esta etiqueta, así que dejo el href vacio. tiene que ver con la posible y negativa duplicación de urls. es algo para investigar por mi cuenta.-->
+
+<meta name="author" content="Ignacio Martínez">
+<meta name="generator" content="Adobe Dreamweaver CC, Sublime Text">
+<meta name="test-browsers" content="Firefox v69.0 (64bit) - Windows">
+<!--esta etiqueta me la he inventado yo. por lo menos, me puede servir a mí mismo de referencia, para saber en qué navegadores he comprobado el funcionamiento de la página.-->
+
+<!--BOOTSTRAP-->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+<link href="css/estilo.css" rel="stylesheet">
+<script src="../js/script.js"></script>
+</head>
+<body>
+<div class="container d-flex flex-column" id="main_container"> 
+  <!--he tenido que añadir la clase .d-flex de bootstrap. o sea, display: flex;. me sorprende, porque creo que bootstrap es display: flex; por defecto. no sé si tiene algo que ver con el hecho de que estoy usando el formato flex en columna, y no en fila. en cualquier caso, he convertido este div principal en columna para invertir el orden de elementos, a través de las clase .order-md- de bootstrap, como comento más abajo.--> 
+  <!--he conseguido lo que pretendía. ahora tengo que averiguar qué hay que hacer para que en el tamaño pequeño el .container principal vuelva a actuar como .container-fluid.--> 
+  
+  <!--INICIO NAV-->
+  <nav class="navbar navbar-expand-md sticky-top order-md-2" id="nav_top"> 
+    <!--con la clase .order-md-2, coloco nav debajo de header a partir del tamaño mediano, que es en el que el menú collapsable se convierte en barra horizontal.-->
+    <button class="navbar-toggler ml-auto" type="button" data-toggle="collapse" data-target="#collapsibleNavbar"> 
+    <!--con la clase de bootstrap .lm-auto he conseguido mover el botón del menú colapsable a la derecha. si añadiese .mr-auto, lógicamente el botón habría quedado centrado en la barra de navegación, con un margen auto en cada uno de los dos lados.--> 
+    <span class="navbar-toggler-icon"></span> </button>
+    <div class="collapse navbar-collapse w-75" id="collapsibleNavbar">
+      <ul class="navbar-nav align-items-end justify-content-around col-md-12">
+        <li class="nav-item"> <a class="nav-link" href="#">GALERÍA</a></li>
+        <li class="nav-item"> <a class="nav-link" href="#">CONTACTO</a></li>
+        <li class="nav-item"> <a class="nav-link" href="#">ENLACES</a></li>
+        <li class="nav-item"> <a class="nav-link" href="#">MAPAWEB</a></li>
+        <li class="nav-item"> <a class="nav-link" href="#">DOCUMENTOS</a></li>
+        <li class="nav-item"> <a class="nav-link" href="#">DESCARGAS</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!--FIN NAV--> 
+  
+  <!--INICIO HEADER-->
+  <header class="jumbotron jumbotron-fluid"> 
+    <!--he copiado y pegado el siguiente texto de la página oficial de bootstrap, para entender cómo afectan las clases utilizadas: 'to make the jumbotron full width, and without rounded corners, add the .jumbotron-fluid modifier class and add a .container or .container-fluid within'.-->
+    <div class="container order-md-1"> 
+      <!--con .order-md-1 sitúo header encima de nav a partir del tamaño -md-.-->
+      <h1>El lobo ibérico</h1>
+      <h2>Asociación para la Conservación y Estudio del Lobo Ibérico</h2>
+    </div>
+  </header>
+  <!--FIN HEADER--> 
+  
+  <!--INICIO MAIN-->
+  
+  <main class="row order-md-3"> 
+    <!--creo que en general es mejor indicar siempre en un div aparte la clase .row de bootstrap.-->
+    <nav class="col-12 col-lg-3 navbar justify-content-center align-items-lg-start" id="nav_side">
+      <ul class="navbar-nav w-100">
+        <!--configurar la clase .active.-->
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="lobo.html">El lobo</a></li>
+        <li class="nav-item"><a class="nav-link" href="lobo_es.html">El lobo en España</a></li>
+        <li class="nav-item"><a class="nav-link" href="trabajo.html">Nuestro trabajo</a></li>
+        <li class="nav-item"><a class="nav-link" href="legal.html">Estatus legal y gestión</a></li>
+        <li class="nav-item"><a class="nav-link" href="conservacion.html">Consevación</a></li>
+        <li class="nav-item"><a class="nav-link" href="biblio.html">Bibliografía</a></li>
+        <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+      </ul>
+    </nav>
+    <hr class="container">
+    <article class="col-12 col-lg-6" id="border_article"> <!-- TemplateBeginEditable name="middle" --> content <!-- TemplateEndEditable --> </article>
+    <hr class="container">
+    <!--seguramente aplicar .container a hr es una solución un poco burda, pero funciona perfectamente para que ocupe el mimo espacio que el resto de .container.-->
+    <article class="col-12 col-lg-3">
+      <h3>NOTICIAS</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Obcaecati ad quibusdam.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Obcaecati ad quibusdam.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Obcaecati ad quibusdam.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+      <p id="last_p">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Obcaecati ad quibusdam.</p>
+      <div class="row">
+        <div class="col-md-6 col-lg-12" id="div_img_1"> <img src="img/denuncia.png" alt="Imagen que te invita a denunciar el maltrato a los lobos."> </div>
+        <div class="col-md-6 col-lg-12" id="div_img_2"> <img src="img/exposicion.png" alt="Imagen sobre nuestra exposición 'El Lobo Ibérico'."> </div>
+        <div class="col-md-6 col-lg-12" id="div_img_3"> <img src="img/firma.png" alt="Imagen sobre nuestra recogida de firmas."> </div>
+        <div class="col-md-6 col-lg-12" id="div_img_4"> <img src="img/socio.png" alt="Imagen para motivarte a hacerte nuestro socio."> </div>
+      </div>
+    </article>
+  </main>
+  <!--FIN MAIN--> 
+  
+  <!--INICIO FOOTER-->
+  <footer class="container justify-content-center order-md-4">
+    <p class="text-center">El Lobo Ibérico - Sitio web diseñado por PD Ediciones</p>
+  </footer>
+  <!--FIN FOOTER--> 
+  
+</div>
+</body>
+</html>
