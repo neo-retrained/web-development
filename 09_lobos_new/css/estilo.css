@@ -1,53 +1,58 @@
 @charset "UTF-8";
 body {
-	scroll-behavior: smooth;
+  scroll-behavior: smooth;
   min-width: 320px;
-  /*este min-width: 240px; es la anchura del modelo más pequeño que aparece en responsive design mode de firefox. se trata del modelo nokia 8110 4g. lo incluyo solo para que la barra de navegación no aparezca antes de esta anchura mínima. pero aún así, no me moy a detener en diseños menores de 320px, que son los que tienen los iphone5/se, como el que yo tengo, y que aparentemente son uno de los modelos más pequeños del mercado.*/
+  /* Este min-width: 240px; es la anchura del modelo más pequeño que aparece en responsive design mode de firefox. se trata del modelo nokia 8110 4g. lo incluyo solo para que la barra de navegación no aparezca antes de esta anchura mínima. pero aún así, no me moy a detener en diseños menores de 320px, que son los que tienen los iphone5/se, como el que yo tengo, y que aparentemente son uno de los modelos más pequeños del mercado. */
 }
 
 /*=====MAIN CONTAINER=====*/
 #main_container {
   
-  /*tengo la impresión de que esta no es la solución más optima para lo que quiero conseguir. he eliminado los 15px de padding que vienen por defecto en un .container bootstrap para que en los tamaños -sm- y menores #main_container ocupe el 100% del ancho. eso significa que en los tamaños mayores ese padding también desaparece, de manera que #main_container tiene la apariencia de ser un poco mayor.*/
+  /* Tengo la impresión de que esta no es la solución más optima para lo que quiero conseguir. he eliminado los 15px de padding que vienen por defecto en un .container bootstrap para que en los tamaños -sm- y menores #main_container ocupe el 100% del ancho. eso significa que en los tamaños mayores ese padding también desaparece, de manera que #main_container tiene la apariencia de ser un poco mayor. */
 }
+
 /*=====HEADER=====*/
 .jumbotron {
   background-color: #C9A98A;
   margin: 0 -15px;
-  /**/
 }
+
 h2 {
   font-size: 24px;
   font-weight: normal;
 }
 
 /*=====NAV_TOP=====*/
-
 #nav_top {
   background-color: #8B5932;
   margin: 0 -15px;
-  /**/
 }
+
 button.navbar-toggler {
   margin-bottom: 0.5rem;
 }
+
 #nav_top ul {
   padding-right: 0;
 }
+
 #nav_top a {
   color: #000;
   padding-left: 0.5rem;
 }
+
 #nav_top a:hover {
   color: #C9A98A;
   border-left: 1px solid #C9A98A;
 }
+
 .navbar-toggler {
   border: 1.5px solid rgba(201,169,130, 0.6);
 }
+
 .navbar-toggler-icon{
   background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(201,169,130, 0.6)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
-  /*añadiendo este bloque, y después de investigar en stackoverflow, he conseguido cambiar el color de las 'rallitas' del botón del menú colapsable. creo que lo que hace es recoger la imagen original desde w3c schools. esta imagen viene en formato rgba. yo he modificado el color y la transparencia, como sigue: stroke='rgba(201,169,130, 0.6)*/
+  /* Añadiendo este bloque, y después de investigar en stackoverflow, he conseguido cambiar el color de las 'rallitas' del botón del menú colapsable. creo que lo que hace es recoger la imagen original desde w3c schools. esta imagen viene en formato rgba. yo he modificado el color y la transparencia, como sigue: stroke='rgba(201,169,130, 0.6)*/
 }
 
 /*=====MAIN=====*/
@@ -55,10 +60,12 @@ button.navbar-toggler {
 #nav_side {
   margin: 16px 0 0;
 }
+
 #nav_side li {
   display: flex;
   justify-content: center;
 }
+
 #nav_side li a {
   color: #000;
 }
@@ -68,18 +75,23 @@ hr {
   background-color: #8B5932;
   margin: 0 auto;
 }
+
 article {
   margin-top: 16px;
 }
+
 h3 {
   font-size: 28px;
 }
+
 #last_p {
   margin-bottom: 0;
 }
+
 article div {
   margin-top: 16px;
 }
+
 /*
 #div_img_1 {
   padding-right: 8px;
@@ -96,9 +108,10 @@ article div {
   margin-top: 24px;
 }
 */
+
 img {
   width: 100%;
-  /*al aplicar width: 100%;, margin: 0 auto; no es necesario.*/
+  /* Al aplicar width: 100%;, margin: 0 auto; no es necesario. */
 }
 
 /*=====FOOTER=====*/
@@ -107,6 +120,7 @@ footer {
   padding: 16px 0;
   margin: 24px 0 0;
 }
+
 footer p {
   margin-bottom: 0;
   font-weight: 500;
@@ -114,16 +128,15 @@ footer p {
 
 /*=====RESPONSIVE=====*/
 
-/*-sm- devices (landscape phones, 576px and up)*/
+/* -sm- devices (landscape phones, 576px and up). */
 @media only screen and (min-width: 576px) {
-
 }
 
-/*-md- devices (tablets, 768px and up)*/
+/* -md- devices (tablets, 768px and up). */
 @media only screen and (min-width: 768px) {
 }
 
-/*-lg- devices (desktops, 992px and up)*/
+/* -lg- devices (desktops, 992px and up). */
 @media only screen and (min-width: 992px) {
   hr {display: none;}
   #border_article {border-left: 2px solid #C9A98A;
